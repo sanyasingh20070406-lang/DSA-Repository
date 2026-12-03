@@ -1,0 +1,66 @@
+What is Kotlin?
+
+Kotlin is a modern, statically typed programming language developed by JetBrains. It was officially released in 2016 and is widely used for Android development, backend development, and cross-platform applications.
+Advantages of Kotlin
+
+Some important advantages of Kotlin are:
+
+Concise Syntax: Requires less code compared to Java for many operations.
+
+Null Safety: Helps prevent NullPointerException through its type system.
+
+Java Interoperability: Can work seamlessly with existing Java code and libraries.
+
+Object-Oriented Programming: Supports classes, objects, inheritance, and interfaces.
+
+Functional Programming: Supports lambda expressions, higher-order functions, and functional operations.
+
+Coroutines: Makes asynchronous programming easier.
+
+Multiplatform Support: Can share code across Android, iOS, desktop, and backend platforms.
+
+Smart Casts: Automatically handles certain type conversions after type checks.
+
+ Where is Kotlin Used?
+
+Android Application Development
+
+Backend Development
+
+Cross-platform Application Development
+
+Desktop Applications
+
+Competitive Programming
+
+//Today, I solved my first competitive programming question using Kotlin 1.7.20.
+
+Problem: Calculate the remaining time in minutes until midnight.
+
+Approach
+
+Read the number of test cases.
+
+Take the current hour (h) and minute (m) as input.
+
+Calculate the remaining minutes until midnight.
+
+Print the result for each test case.
+
+Kotlin Code
+
+fun main() {
+    val t = readLine()!!.toInt()
+
+    repeat(t) {
+        val (h, m) = readLine()!!
+            .split(" ")
+            .map { it.toInt() }
+
+        val remainingMinutes = (24 - h) * 60 - m
+
+        println(remainingMinutes)
+    }
+}
+
+Codeforces Question Link : https://codeforces.com/contest/2286/problem/A
