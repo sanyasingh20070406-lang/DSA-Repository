@@ -64,3 +64,12 @@ fun main() {
 }
 
 Codeforces Question Link : https://codeforces.com/contest/2286/problem/A
+Final complexity 
+Time Complexity
+O(t)
+
+
+Auxiliary Space Complexity
+O(1)
+
+t = number of test cases
